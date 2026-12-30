@@ -1,6 +1,6 @@
 # Shoot
 
-**Captura e edição de imagens de tela para Windows**  
+**Captura de imagens de tela para Windows**  
 **Screenshot capture and annotation for Windows**  
 **Captura y edición de imágenes de pantalla para Windows**
 
