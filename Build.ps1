@@ -1,4 +1,4 @@
-﻿param(
+param(
     [string]$OutputPath = (Join-Path $PSScriptRoot 'bin\Shoot.exe'),
     [switch]$Test
 )

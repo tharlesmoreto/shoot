@@ -85,6 +85,10 @@ internal sealed partial class AreaSelector : Form
     private static readonly int[] HandleDirectionsY = { -1, -1, -1, 0, 0, 1, 1, 1 };
     public Rectangle Selection { get; private set; }
     public bool PinRequested { get; private set; }
+    public bool RecordingRequested { get; private set; }
+    public RecordingAudioMode RecordingAudio { get; private set; }
+    public RecordingAudioMode DefaultRecordingAudio { get; set; }
+    internal Action<Rectangle> PrepareRecording { get; set; }
     private bool CanAdjustSelection { get { return !hasAnnotations; } }
 
     public AreaSelector(Bitmap screenshot, Rectangle bounds, Rectangle initial)
@@ -137,6 +141,7 @@ internal sealed partial class AreaSelector : Form
         colorButton = AddAction("■", "Escolher cor", ChooseColor, sideTools);
         colorButton.ForeColor = markColor;
         thicknessButton = AddAction("↕", "Espessura", ChooseThickness, sideTools);
+        AddAction("●", "Gravar tela", BeginRecording, sideTools);
         thicknessMenu = new ContextMenuStrip { BackColor = ToolbarColor, ForeColor = Color.White,
             Renderer = thicknessRenderer, ShowImageMargin = false, ShowCheckMargin = false,
             Padding = new Padding(4), DropShadowEnabled = false };

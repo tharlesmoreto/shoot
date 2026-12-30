@@ -26,6 +26,22 @@ internal sealed partial class AreaSelector
         DialogResult = DialogResult.OK;
     }
 
+    private void BeginRecording()
+    {
+        using (var dialog = new RecordingAudioDialog(DefaultRecordingAudio))
+        {
+            if (PrepareRecording != null) PrepareRecording(Selection);
+            if (dialog.ShowDialog(this) != DialogResult.OK)
+            {
+                if (PrepareRecording != null) PrepareRecording(Rectangle.Empty);
+                return;
+            }
+            RecordingAudio = dialog.Mode;
+            RecordingRequested = true;
+            DialogResult = DialogResult.OK;
+        }
+    }
+
     private void SaveSelection()
     {
         try

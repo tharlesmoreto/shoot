@@ -132,6 +132,13 @@ internal sealed class ChoiceSelector : Button
         options.Renderer = new FormatMenuRenderer();
         options.DropShadowEnabled = false;
         options.Opened += delegate { RoundOptions(); optionRows.Focus(); Invalidate(); };
+        options.Closing += delegate(object sender, ToolStripDropDownClosingEventArgs e)
+        {
+            // Let the selector handle its own click before the popup dismisses itself.
+            if (e.CloseReason == ToolStripDropDownCloseReason.AppClicked &&
+                Visible && ClientRectangle.Contains(PointToClient(Cursor.Position)))
+                e.Cancel = true;
+        };
         options.Closed += delegate { Invalidate(); };
         options.SizeChanged += delegate { RoundOptions(); };
         optionRows = new SelectorOptions(formats, delegate(int index)
@@ -159,9 +166,24 @@ internal sealed class ChoiceSelector : Button
         }
     }
 
+    internal void SetOptionLabels(params string[] labels)
+    {
+        if (labels.Length != formats.Length) throw new ArgumentException("Option count must stay the same.");
+        Array.Copy(labels, formats, labels.Length);
+        Text = formats[selectedIndex];
+        optionRows.AccessibleDescription = String.Join(", ", formats);
+        optionRows.Invalidate();
+    }
+
     protected override void OnClick(EventArgs e)
     {
         base.OnClick(e);
+        if (options.Visible)
+        {
+            options.Close();
+            Focus();
+            return;
+        }
         optionRows.Font = Font;
         optionRows.AccessibleName = AccessibleName;
         optionRows.ResetFocus(selectedIndex);

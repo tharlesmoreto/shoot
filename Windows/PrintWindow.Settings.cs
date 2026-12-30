@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -63,12 +63,10 @@ internal sealed partial class PrintWindow
         generalOptions.Controls.Add(languageRow);
         general.Controls.Add(generalOptions);
 
-        var formatRows = new TableLayoutPanel { Dock = DockStyle.Top, AutoSize = true, ColumnCount = 2, RowCount = 2 };
-        formatRows.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 60));
-        formatRows.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 40));
-        formatRows.RowStyles.Add(new RowStyle(SizeType.Absolute, 46));
-        formatRows.RowStyles.Add(new RowStyle(SizeType.Absolute, 36));
-        exportFormat = new ChoiceSelector { Dock = DockStyle.Fill, Margin = new Padding(0, 3, 0, 8) };
+        var formatRows = new TableLayoutPanel { Dock = DockStyle.Top, AutoSize = true, ColumnCount = 2 };
+        formatRows.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 53));
+        formatRows.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 47));
+        exportFormat = FormatChoice("PNG", "JPEG");
         exportQuality = new QualitySlider { Minimum = 1, Maximum = 100, Value = 100, Dock = DockStyle.Fill,
             AutoSize = false, Height = 28, TickStyle = TickStyle.None, SmallChange = 1, LargeChange = 10,
             BackColor = ShootTheme.PanelBackground, AccessibleName = "Qualidade do print", Margin = new Padding(3, 3, 3, 0) };
@@ -80,10 +78,21 @@ internal sealed partial class PrintWindow
         qualityRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 60));
         qualityRow.Controls.Add(exportQuality, 0, 0);
         qualityRow.Controls.Add(qualityValue, 1, 0);
-        formatRows.Controls.Add(new Label { Text = "Formato padrão ao salvar", AutoSize = true, Anchor = AnchorStyles.Left }, 0, 0);
-        formatRows.Controls.Add(exportFormat, 1, 0);
-        formatRows.Controls.Add(new Label { Text = "Qualidade do print", AutoSize = true, Anchor = AnchorStyles.Left }, 0, 1);
-        formatRows.Controls.Add(qualityRow, 1, 1);
+        videoFrameRate = FormatChoice("Automático", "30 fps", "60 fps");
+        videoQuality = FormatChoice("Padrão", "Alta", "Máxima");
+        recordingAudioSource = FormatChoice(RecordingAudioDialog.ModeLabels());
+        recordingAudioQuality = FormatChoice("128 kbps", "160 kbps", "192 kbps");
+        AddFormatHeading(formatRows, "Imagem");
+        AddFormatRow(formatRows, "Formato padrão ao salvar", exportFormat);
+        AddFormatRow(formatRows, "Qualidade do print", qualityRow);
+        AddFormatHeading(formatRows, "Vídeo");
+        AddFormatRow(formatRows, "Formato de vídeo", new Label { Text = "MP4 · Full HD (1920 × 1080)",
+            AutoSize = true, Anchor = AnchorStyles.Left, Margin = Padding.Empty }, 26);
+        AddFormatRow(formatRows, "Taxa de quadros", videoFrameRate);
+        AddFormatRow(formatRows, "Qualidade do vídeo", videoQuality);
+        AddFormatHeading(formatRows, "Áudio");
+        AddFormatRow(formatRows, "Fonte de áudio padrão", recordingAudioSource);
+        AddFormatRow(formatRows, "Qualidade do áudio", recordingAudioQuality);
         formats.Controls.Add(formatRows);
 
         LoadPreferences();
@@ -109,6 +118,9 @@ internal sealed partial class PrintWindow
             qualityValue.Text = exportQuality.Value + "%";
             SavePreferences();
         };
+
+        foreach (ChoiceSelector choice in new[] { videoFrameRate, videoQuality, recordingAudioSource, recordingAudioQuality })
+            choice.SelectedIndexChanged += delegate { SavePreferences(); };
 
         string[,] shortcutsList =
         {
@@ -191,6 +203,11 @@ internal sealed partial class PrintWindow
         trayMenu.Items.Add("Tela inteira", null, delegate { BeginCapture(false); });
         trayMenu.Items.Add("Sair do Shoot", null, delegate
         {
+            if (recordingStop != null)
+            {
+                recordingStop.Cancel();
+                return;
+            }
             exitRequested = true;
             Close();
         });
@@ -200,7 +217,9 @@ internal sealed partial class PrintWindow
         };
         trayIcon.MouseClick += delegate(object sender, MouseEventArgs e)
         {
-            if (e.Button == MouseButtons.Left) BeginCapture(true);
+            if (e.Button != MouseButtons.Left) return;
+            if (recordingStop != null) recordingStop.Cancel();
+            else BeginCapture(true);
         };
         RegisterSettingTranslations(settingsLayout);
         TranslateSettings();
@@ -223,6 +242,30 @@ internal sealed partial class PrintWindow
         UpdateWindowCorners();
     }
 
+    private static ChoiceSelector FormatChoice(params string[] options)
+    {
+        return new ChoiceSelector(options) { Dock = DockStyle.Fill, Margin = new Padding(0, 3, 0, 3) };
+    }
+
+    private static void AddFormatHeading(TableLayoutPanel table, string text)
+    {
+        int row = table.RowCount++;
+        table.RowStyles.Add(new RowStyle(SizeType.Absolute, row == 0 ? 23 : 32));
+        var heading = new Label { Text = text, ForeColor = ShootTheme.Accent, AutoSize = true,
+            Anchor = AnchorStyles.Left | AnchorStyles.Bottom, Margin = new Padding(3, 0, 0, 4) };
+        table.Controls.Add(heading, 0, row);
+        table.SetColumnSpan(heading, 2);
+    }
+
+    private static void AddFormatRow(TableLayoutPanel table, string text, Control control, int height = 40)
+    {
+        int row = table.RowCount++;
+        table.RowStyles.Add(new RowStyle(SizeType.Absolute, height));
+        table.Controls.Add(new Label { Text = text, AutoSize = true, Anchor = AnchorStyles.Left }, 0, row);
+        control.AccessibleName = text;
+        table.Controls.Add(control, 1, row);
+    }
+
     private void RegisterSettingTranslations(Control parent)
     {
         if (AppLanguage.HasTranslation(parent.Text)) settingsTranslations.Add(parent, parent.Text);
@@ -238,6 +281,13 @@ internal sealed partial class PrintWindow
             foreach (Control control in titleBar.Controls)
                 if (control.Tag is string) control.AccessibleName = AppLanguage.Get((string)control.Tag);
             languageSelector.AccessibleName = AppLanguage.Get("Idioma");
+            videoFrameRate.SetOptionLabels(AppLanguage.Get("Automático"), "30 fps", "60 fps");
+            videoQuality.SetOptionLabels(AppLanguage.Get("Padrão"), AppLanguage.Get("Alta"), AppLanguage.Get("Máxima"));
+            recordingAudioSource.SetOptionLabels(RecordingAudioDialog.ModeLabels());
+            videoFrameRate.AccessibleName = AppLanguage.Get("Taxa de quadros");
+            videoQuality.AccessibleName = AppLanguage.Get("Qualidade do vídeo");
+            recordingAudioSource.AccessibleName = AppLanguage.Get("Fonte de áudio padrão");
+            recordingAudioQuality.AccessibleName = AppLanguage.Get("Qualidade do áudio");
             exportFormat.AccessibleName = AppLanguage.Get("Formato padrão ao salvar");
             exportQuality.AccessibleName = AppLanguage.Get("Qualidade do print");
             trayMenu.Items[0].Text = AppLanguage.Get("Configurações");
@@ -294,6 +344,10 @@ internal sealed partial class PrintWindow
         lastSelection = preferences.LastSelection;
         PrintExport.PreferJpeg = preferences.PreferJpeg;
         exportQuality.Value = PrintExport.JpegQuality = preferences.JpegQuality;
+        videoFrameRate.SelectedIndex = preferences.VideoFrameRate;
+        videoQuality.SelectedIndex = preferences.VideoQuality;
+        recordingAudioSource.SelectedIndex = preferences.RecordingAudioSource;
+        recordingAudioQuality.SelectedIndex = preferences.RecordingAudioQuality;
         AppLanguage.Selected = preferences.Language;
     }
 
@@ -306,6 +360,10 @@ internal sealed partial class PrintWindow
             UsePrintScreen = mainCapture.Checked,
             PreferJpeg = PrintExport.PreferJpeg,
             JpegQuality = PrintExport.JpegQuality,
+            VideoFrameRate = videoFrameRate.SelectedIndex,
+            VideoQuality = videoQuality.SelectedIndex,
+            RecordingAudioSource = recordingAudioSource.SelectedIndex,
+            RecordingAudioQuality = recordingAudioQuality.SelectedIndex,
             Language = AppLanguage.Selected
         };
         preferences.Save(SettingsPath);

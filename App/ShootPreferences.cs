@@ -10,6 +10,10 @@ internal sealed class ShootPreferences
     public bool PreferJpeg;
     public int JpegQuality = 100;
     public int Language;
+    public int VideoFrameRate;
+    public int VideoQuality = 1;
+    public int RecordingAudioSource;
+    public int RecordingAudioQuality = 2;
 
     public static ShootPreferences Load(string path)
     {
@@ -30,10 +34,21 @@ internal sealed class ShootPreferences
             int language;
             if (values.Length > 8 && Int32.TryParse(values[8], out language) && language >= 0 && language <= 2)
                 preferences.Language = language;
+            preferences.VideoFrameRate = ReadChoice(values, 9, 3, preferences.VideoFrameRate);
+            preferences.VideoQuality = ReadChoice(values, 10, 3, preferences.VideoQuality);
+            preferences.RecordingAudioSource = ReadChoice(values, 11, 4, preferences.RecordingAudioSource);
+            preferences.RecordingAudioQuality = ReadChoice(values, 12, 3, preferences.RecordingAudioQuality);
         }
         catch (IOException) { }
         catch (UnauthorizedAccessException) { }
         return preferences;
+    }
+
+    private static int ReadChoice(string[] values, int position, int count, int defaultValue)
+    {
+        int index;
+        return values.Length > position && Int32.TryParse(values[position], out index) && index >= 0 && index < count
+            ? index : defaultValue;
     }
 
     public void Save(string path)
@@ -47,7 +62,9 @@ internal sealed class ShootPreferences
                 LastSelection.X.ToString(), LastSelection.Y.ToString(),
                 LastSelection.Width.ToString(), LastSelection.Height.ToString(),
                 UsePrintScreen ? "1" : "0", PreferJpeg ? "JPEG" : "PNG",
-                JpegQuality.ToString(), Language.ToString()
+                JpegQuality.ToString(), Language.ToString(),
+                VideoFrameRate.ToString(), VideoQuality.ToString(),
+                RecordingAudioSource.ToString(), RecordingAudioQuality.ToString()
             });
         }
         catch (IOException) { }

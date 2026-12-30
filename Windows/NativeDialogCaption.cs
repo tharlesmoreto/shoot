@@ -7,6 +7,7 @@ using System.Windows.Forms;
 internal static class NativeDialogCaption
 {
     private delegate IntPtr HookProc(int code, IntPtr window, IntPtr details);
+    private static readonly uint PromoteDialog = RegisterWindowMessage("Shoot.PromoteSaveDialog");
 
     private sealed class CaptionWindow : NativeWindow
     {
@@ -24,6 +25,12 @@ internal static class NativeDialogCaption
 
         protected override void WndProc(ref Message message)
         {
+            if (PromoteDialog != 0 && message.Msg == PromoteDialog)
+            {
+                SetWindowPos(Handle, new IntPtr(-1), 0, 0, 0, 0, 0x0003);
+                SetForegroundWindow(Handle);
+                return;
+            }
             // The shell can request its alternate small icon without sending WM_SETICON.
             if (message.Msg == GetIcon)
             {
@@ -35,7 +42,7 @@ internal static class NativeDialogCaption
         }
     }
 
-    internal static T ShowWithoutIcon<T>(IWin32Window owner, Func<T> show)
+    internal static T ShowWithoutIcon<T>(IWin32Window owner, Func<T> show, bool topMost = false)
     {
         IntPtr ownerHandle = owner.Handle;
         // A null icon lets the shell fall back to the window class or owner icon.
@@ -56,7 +63,13 @@ internal static class NativeDialogCaption
                     int style = GetWindowLong(window, exStyle);
                     if ((style & modalFrame) == 0)
                         SetWindowLong(window, exStyle, style | modalFrame);
-                    SetWindowPos(window, IntPtr.Zero, 0, 0, 0, 0, 0x0037);
+                    if (topMost)
+                    {
+                        SetWindowPos(window, new IntPtr(-1), 0, 0, 0, 0, 0x0033);
+                        if (PromoteDialog != 0) PostMessage(window, PromoteDialog, IntPtr.Zero, IntPtr.Zero);
+                    }
+                    else
+                        SetWindowPos(window, IntPtr.Zero, 0, 0, 0, 0, 0x0037);
                 }
             }
             return CallNextHookEx(IntPtr.Zero, code, window, details);
@@ -102,6 +115,15 @@ internal static class NativeDialogCaption
 
     [DllImport("user32.dll")]
     private static extern bool SetWindowPos(IntPtr window, IntPtr after, int x, int y, int width, int height, uint flags);
+
+    [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+    private static extern uint RegisterWindowMessage(string name);
+
+    [DllImport("user32.dll")]
+    private static extern bool PostMessage(IntPtr window, uint message, IntPtr wParam, IntPtr lParam);
+
+    [DllImport("user32.dll")]
+    private static extern bool SetForegroundWindow(IntPtr window);
 
     [DllImport("user32.dll")]
     private static extern IntPtr SendMessage(IntPtr window, uint message, IntPtr wParam, IntPtr lParam);

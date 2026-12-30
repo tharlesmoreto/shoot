@@ -17,8 +17,8 @@ Para gerar o instalador com o aplicativo e os contratos nos três idiomas incorp
 ## Estrutura
 
 - `App/` contém a inicialização, a instância única, o idioma e as preferências.
-- `Capture/` contém a seleção, as ferramentas, o texto, o histórico de edição, a paleta e a exportação.
-- `Dialogs/` contém a personalização do seletor de cores nativo.
+- `Capture/` contém a seleção, as ferramentas, o texto, o histórico de edição, a paleta, a exportação de imagens e a gravação de vídeo e áudio.
+- `Dialogs/` contém o seletor de cores nativo e a escolha de áudio.
 - `Windows/` contém as configurações, os controles visuais, as sombras e o print fixado.
 - `Assets/` contém o ícone incorporado ao executável.
 - `Installer/` contém o assistente de instalação e os contratos de licença.

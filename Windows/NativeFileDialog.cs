@@ -13,6 +13,17 @@ internal static class NativeFileDialog
 
     internal static string Save(IWin32Window owner, string fileName, string filter, bool preferJpeg)
     {
+        return SaveFile(owner, fileName, filter, preferJpeg ? 2u : 1u, preferJpeg ? "jpg" : "png");
+    }
+
+    internal static string SaveVideo(IWin32Window owner, string fileName)
+    {
+        return SaveFile(owner, fileName, "MP4 (*.mp4)|*.mp4", 1, "mp4", true);
+    }
+
+    private static string SaveFile(IWin32Window owner, string fileName, string filter, uint index, string extension,
+        bool topMost = false)
+    {
         var type = Type.GetTypeFromCLSID(new Guid("C0B4E2F3-BA21-4773-8DBA-335EC946EB8B"), true);
         var dialog = (IFileDialog)Activator.CreateInstance(type);
         try
@@ -23,10 +34,10 @@ internal static class NativeFileDialog
                 filters[i] = new FileFilter { Name = parts[i * 2], Pattern = parts[i * 2 + 1] };
             dialog.SetOptions(dialog.GetOptions() | OverwritePrompt | NoChangeDirectory | ForceFileSystem);
             dialog.SetFileTypes((uint)filters.Length, filters);
-            dialog.SetFileTypeIndex(preferJpeg ? 2u : 1u);
-            dialog.SetDefaultExtension(preferJpeg ? "jpg" : "png");
+            dialog.SetFileTypeIndex(index);
+            dialog.SetDefaultExtension(extension);
             dialog.SetFileName(fileName);
-            return Show(owner, dialog);
+            return Show(owner, dialog, topMost);
         }
         finally { Marshal.ReleaseComObject(dialog); }
     }
@@ -52,9 +63,9 @@ internal static class NativeFileDialog
         finally { Marshal.ReleaseComObject(dialog); }
     }
 
-    private static string Show(IWin32Window owner, IFileDialog dialog)
+    private static string Show(IWin32Window owner, IFileDialog dialog, bool topMost = false)
     {
-        int result = NativeDialogCaption.ShowWithoutIcon(owner, () => dialog.Show(owner.Handle));
+        int result = NativeDialogCaption.ShowWithoutIcon(owner, () => dialog.Show(owner.Handle), topMost);
         if (result == Cancelled) return null;
         Marshal.ThrowExceptionForHR(result);
         IShellItem selection = dialog.GetResult();

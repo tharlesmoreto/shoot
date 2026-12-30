@@ -35,6 +35,11 @@ internal sealed partial class AreaSelector
                     case "□":
                         graphics.DrawRectangle(pen, 2.5f, 3.5f, 11, 9);
                         break;
+                    case "●":
+                        graphics.DrawEllipse(pen, 2, 2, 12, 12);
+                        using (var recording = new SolidBrush(Color.FromArgb(240, 92, 102)))
+                            graphics.FillEllipse(recording, 5, 5, 6, 6);
+                        break;
                     case "■":
                         graphics.FillRectangle(brush, 2.5f, 3.5f, 11, 9);
                         break;

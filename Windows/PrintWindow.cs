@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Imaging;
@@ -40,6 +40,7 @@ internal sealed partial class PrintWindow : Form
     private readonly CheckBox mainCapture;
     private readonly CheckBox startWithWindows;
     private readonly ChoiceSelector exportFormat;
+    private readonly ChoiceSelector videoFrameRate, videoQuality, recordingAudioSource, recordingAudioQuality;
     private readonly ChoiceSelector languageSelector;
     private readonly Dictionary<Control, string> settingsTranslations = new Dictionary<Control, string>();
     private readonly TrackBar exportQuality;
@@ -275,6 +276,9 @@ internal sealed partial class PrintWindow : Form
         bool restoreSettings = Visible && WindowState != FormWindowState.Minimized;
         bool completed = false;
         Bitmap toPin = null;
+        Rectangle recordingArea = Rectangle.Empty;
+        RecordingOverlay recordingOverlay = null;
+        RecordingAudioMode recordingAudio = RecordingAudioMode.None;
         try
         {
             bool menuVisible = trayMenu.Visible;
@@ -297,8 +301,23 @@ internal sealed partial class PrintWindow : Form
                 Rectangle initial = selectArea
                     ? (rememberArea.Checked ? lastSelection : Rectangle.Empty)
                     : bounds;
-                using (var selector = new AreaSelector(screenshot, bounds, initial))
+                using (var selector = new AreaSelector(screenshot, bounds, initial)
+                { DefaultRecordingAudio = (RecordingAudioMode)recordingAudioSource.SelectedIndex })
                 {
+                    selector.PrepareRecording = selection =>
+                    {
+                        if (selection.IsEmpty)
+                        {
+                            if (recordingOverlay != null) recordingOverlay.Dispose();
+                            recordingOverlay = null;
+                            return;
+                        }
+                        RecordingOverlay.DisableTransitions(selector);
+                        selection.Offset(bounds.Location);
+                        if (selection.Contains(bounds)) return;
+                        recordingOverlay = new RecordingOverlay(bounds, selection);
+                        recordingOverlay.ShowBehind(selector);
+                    };
                     if (selector.ShowDialog() != DialogResult.OK) return;
                     completed = true;
                     Rectangle area = selector.Selection;
@@ -310,8 +329,15 @@ internal sealed partial class PrintWindow : Form
                     }
                     if (selector.PinRequested)
                         toPin = selector.SnapshotSelection();
+                    if (selector.RecordingRequested)
+                    {
+                        recordingArea = area;
+                        recordingArea.Offset(bounds.Location);
+                        recordingAudio = selector.RecordingAudio;
+                    }
                 }
             }
+            if (!recordingArea.IsEmpty) await RecordScreenAsync(recordingArea, recordingAudio, recordingOverlay);
             if (toPin != null)
             {
                 Bitmap image = toPin;
@@ -325,6 +351,7 @@ internal sealed partial class PrintWindow : Form
         }
         finally
         {
+            if (recordingOverlay != null) recordingOverlay.Dispose();
             if (toPin != null) toPin.Dispose();
             capturing = false;
             if (!IsDisposed && !exitRequested && (settingsRequested || (!completed && restoreSettings)))

@@ -1,60 +1,55 @@
-# Shoot
-
-**Captura de imagens de tela para Windows**  
-**Screenshot capture for Windows**  
-**Captura de imágenes de pantalla para Windows**
-
-[![Baixar para Windows / Download for Windows / Descargar para Windows](https://img.shields.io/badge/Windows-Baixar%20%2F%20Download%20%2F%20Descargar-68E5C3?style=for-the-badge)](https://github.com/tharlesmoreto/shoot/releases/download/v1.0-rev2/Shoot-Setup.exe)
-
-[Português](#português) · [English](#english) · [Español](#español)
+<div align="center">
+  <img src="Assets/Shoot.svg" width="80" height="80" alt="Shoot">
+  <h1>Shoot</h1>
+  <p><strong>Capturas e gravações de tela para Windows<br>Screen captures and recordings for Windows<br>Capturas y grabaciones de pantalla para Windows</strong></p>
+  <p>
+    <a href="https://github.com/tharlesmoreto/shoot/releases/download/recording-preview/Shoot.exe"><img src="https://img.shields.io/badge/Windows-Baixar%20Shoot.exe-68E5C3?style=for-the-badge" alt="Baixar Shoot.exe / Download Shoot.exe / Descargar Shoot.exe"></a>
+  </p>
+  <p><a href="#português">Português</a> · <a href="#english">English</a> · <a href="#español">Español</a></p>
+</div>
 
 ## Português
 
-O **Shoot** reúne captura e compartilhamento de imagens em um único fluxo. Use-o para montar tutoriais, ilustrar chamados de suporte ou manter uma referência visual à mão enquanto trabalha.
+O **Shoot** ajuda você a registrar uma parte da tela ou a tela inteira para tutoriais, chamados de suporte e demonstrações.
 
-- **Capture o que precisa.** Selecione uma área ajustável ou capture a tela inteira. A seleção mostra as dimensões da imagem em pixels.
-- **Destaque os detalhes.** Use lápis, marca-texto, linhas, setas, formas e texto para explicar o que aparece na captura. Ajuste cor, espessura e transparência nas ferramentas compatíveis.
-- **Oculte dados ou corrija marcações.** Cubra informações com um retângulo preenchido. Apague marcas com a borracha ou use o histórico para desfazer e refazer.
-- **Use a imagem onde quiser.** Copie para a área de transferência, salve em PNG ou JPEG ou fixe a imagem sobre outras janelas. A captura fixada pode ser movida, redimensionada e removida.
+| Recurso | O que você pode fazer |
+| --- | --- |
+| **Capturas** | Adicione setas, formas, texto e marcações. Copie a imagem, salve em PNG ou JPEG ou fixe sobre outras janelas. |
+| **Gravações** | Grave até 1 minuto em MP4 Full HD (1920 × 1080), com 30 ou 60 fps. Use o áudio do computador, o microfone, os dois ou grave sem som. |
+| **Configurações** | Ajuste os formatos e a qualidade da imagem, do vídeo e do áudio. Use o app em português do Brasil, inglês ou espanhol. |
 
-A interface está disponível em português do Brasil, inglês e espanhol.
+O botão acima baixa o executável da **prévia de gravação**, que abre diretamente no Windows. [Instalador da versão estável](https://github.com/tharlesmoreto/shoot/releases/download/v1.0-rev2/Shoot-Setup.exe) · [Código-fonte da prévia](https://github.com/tharlesmoreto/shoot/releases/download/recording-preview/Shoot-codigo-fonte.zip)
 
-### Aviso do Windows na instalação
-
-O instalador do Shoot ainda não tem assinatura digital. Ao abri-lo, o Microsoft Defender SmartScreen pode exibir **“O Windows protegeu o computador”** por não reconhecer o aplicativo. Esse aviso, por si só, não significa que o Windows detectou um vírus.
-
-Se você baixou o **Shoot-Setup.exe** pelo link oficial acima e reconhece o arquivo, clique em **Mais informações** e depois em **Executar assim mesmo** para iniciar a instalação. Se o arquivo veio de outra fonte ou se o Windows indicar uma ameaça específica, cancele a instalação.
+**Aviso do Windows.** O executável e o instalador ainda não têm assinatura digital. Se o Microsoft Defender SmartScreen mostrar **O Windows protegeu o computador**, confirme que baixou o arquivo de uma destas releases oficiais. Caso decida continuar, clique em **Mais informações** e depois em **Executar assim mesmo**, se a opção aparecer.
 
 ## English
 
-**Shoot** brings screenshot capture and sharing into one workflow. Use it to build tutorials, illustrate support requests, or keep a visual reference visible while you work.
+**Shoot** captures part of your screen or the entire desktop for tutorials, support requests, and demos.
 
-- **Capture what you need.** Select an adjustable region or capture the entire screen. The selection displays the image dimensions in pixels.
-- **Highlight the details.** Use the pencil, highlighter, lines, arrows, shapes, and text to explain what’s on screen. Adjust color, thickness, and opacity where supported.
-- **Cover information or revise annotations.** Use a filled rectangle to cover information, erase marks with the eraser, or undo and redo your markings.
-- **Put the image to work.** Copy it to the clipboard, save it as PNG or JPEG, or pin it above other windows. Move, resize, or dismiss a pinned image as needed.
+| Feature | What you can do |
+| --- | --- |
+| **Screenshots** | Add arrows, shapes, text, and highlights. Copy the image, save it as PNG or JPEG, or pin it above other windows. |
+| **Screen recording** | Record up to 1 minute in Full HD MP4 (1920 × 1080) at 30 or 60 fps. Use computer audio, the microphone, both, or no audio. |
+| **Settings** | Set image, video, and audio preferences. Use Shoot in Brazilian Portuguese, English, or Spanish. |
 
-Its interface is available in Brazilian Portuguese, English, and Spanish.
+The button above downloads the **screen recording preview** as a Windows executable. [Stable installer](https://github.com/tharlesmoreto/shoot/releases/download/v1.0-rev2/Shoot-Setup.exe) · [Preview source code](https://github.com/tharlesmoreto/shoot/releases/download/recording-preview/Shoot-codigo-fonte.zip)
 
-### Windows warning during installation
-
-The Shoot installer is not digitally signed yet. Microsoft Defender SmartScreen may display **“Windows protected your PC”** when it does not recognize the app. This warning alone does not mean Windows detected a virus.
-
-If you downloaded **Shoot-Setup.exe** from the official link above and recognize the file, click **More info** and then **Run anyway** to start installation. If the file came from another source or Windows reports a specific threat, cancel the installation.
+**Windows warning.** The executable and installer are currently unsigned. If Microsoft Defender SmartScreen displays **Windows protected your PC**, confirm you downloaded the file from one of these official releases. If you decide to proceed, click **More info**, then **Run anyway** if available.
 
 ## Español
 
-**Shoot** reúne la captura y el uso compartido de imágenes de pantalla. Sirve para crear tutoriales, ilustrar solicitudes de soporte o mantener una referencia visual a mano mientras trabajas.
+**Shoot** permite capturar una parte de la pantalla o el escritorio completo para tutoriales, solicitudes de soporte y demostraciones.
 
-- **Captura lo que necesitas.** Selecciona un área ajustable o captura toda la pantalla. La selección muestra las dimensiones de la imagen en píxeles.
-- **Resalta los detalles.** Usa el lápiz, el resaltador, las líneas, las flechas, las formas y el texto para explicar lo que aparece en pantalla. Ajusta el color, el grosor y la opacidad en las herramientas compatibles.
-- **Cubre información o corrige las anotaciones.** Usa un rectángulo relleno para cubrir información, borra las marcas con el borrador o deshaz y rehace tus cambios.
-- **Usa la imagen donde la necesites.** Cópiala al portapapeles, guárdala en PNG o JPEG o fíjala sobre otras ventanas. Puedes mover, redimensionar y quitar una captura fijada.
+| Función | Qué puedes hacer |
+| --- | --- |
+| **Capturas** | Añade flechas, formas, texto y resaltados. Copia la imagen, guárdala en PNG o JPEG o fíjala sobre otras ventanas. |
+| **Grabación de pantalla** | Graba hasta 1 minuto en MP4 Full HD (1920 × 1080) a 30 o 60 fps. Usa el audio del equipo, el micrófono, ambos o graba sin sonido. |
+| **Configuración** | Ajusta las preferencias de imagen, vídeo y audio. Usa Shoot en portugués de Brasil, inglés o español. |
 
-La interfaz está disponible en portugués de Brasil, inglés y español.
+El botón de arriba descarga la **versión preliminar de grabación** como ejecutable de Windows. [Instalador de la versión estable](https://github.com/tharlesmoreto/shoot/releases/download/v1.0-rev2/Shoot-Setup.exe) · [Código fuente de la versión preliminar](https://github.com/tharlesmoreto/shoot/releases/download/recording-preview/Shoot-codigo-fonte.zip)
 
-### Aviso de Windows durante la instalación
+**Aviso de Windows.** El ejecutable y el instalador aún no tienen firma digital. Si Microsoft Defender SmartScreen muestra **Windows protegió su PC**, comprueba que descargaste el archivo de una de estas versiones oficiales. Si decides continuar, haz clic en **Más información** y luego en **Ejecutar de todas formas**, si aparece la opción.
 
-El instalador de Shoot aún no tiene firma digital. Microsoft Defender SmartScreen puede mostrar **«Windows protegió su PC»** si no reconoce la aplicación. Este aviso, por sí solo, no significa que Windows haya detectado un virus.
+---
 
-Si descargaste **Shoot-Setup.exe** desde el enlace oficial de arriba y reconoces el archivo, haz clic en **Más información** y luego en **Ejecutar de todas formas** para iniciar la instalación. Si el archivo procede de otra fuente o Windows indica una amenaza específica, cancela la instalación.
+[Compilação / Build / Compilación](BUILD.md)
