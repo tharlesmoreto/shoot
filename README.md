@@ -1,33 +1,42 @@
-# Shoot 1.0
+# Shoot
+
+**Captura e edição de imagens de tela para Windows**  
+**Screenshot capture and annotation for Windows**  
+**Captura y edición de imágenes de pantalla para Windows**
+
+[Baixar para Windows / Download for Windows / Descargar para Windows](https://github.com/tharlesmoreto/shoot/releases/download/v1.0/Shoot-Setup.exe)
 
 [Português](#português) · [English](#english) · [Español](#español)
 
 ## Português
 
-O **Shoot** é um aplicativo de captura de tela para Windows. Com o atalho habilitado nas configurações, pressione **Print Screen** para selecionar uma área. Você também pode clicar no ícone da bandeja.
+O **Shoot** reúne captura, edição e compartilhamento de imagens em um único fluxo. Use-o para montar tutoriais, ilustrar chamados de suporte ou manter uma referência visual à mão enquanto trabalha.
 
-- Anote com lápis, marca-texto, formas, setas e texto. Use a borracha, **Ctrl+Z** para desfazer e **Ctrl+Y** para refazer.
-- Copie com **Ctrl+C**, salve em PNG ou JPEG com **Ctrl+S** ou fixe a captura sobre outras janelas com **Ctrl+F**.
-- Arraste a imagem fixada para movê-la, ajuste o zoom com a rodinha do mouse e dê dois cliques para desafixar.
+- **Capture o que precisa.** Selecione uma área ajustável ou capture a tela inteira. A seleção mostra as dimensões da imagem em pixels.
+- **Destaque os detalhes.** Use lápis, marca-texto, linhas, setas, formas e texto editável para explicar o que aparece na captura. Ajuste cor, espessura e transparência nas ferramentas compatíveis.
+- **Oculte dados ou corrija marcações.** Cubra informações com um retângulo preenchido. Apague marcas com a borracha ou use o histórico para desfazer e refazer.
+- **Use a imagem onde quiser.** Copie para a área de transferência, salve em PNG ou JPEG ou fixe a imagem sobre outras janelas. A captura fixada pode ser movida, redimensionada e removida.
 
-Baixe **Shoot-Setup.exe**, execute o instalador e escolha o idioma e a pasta de instalação. O Windows pode pedir permissão de administrador. [Baixar o instalador](https://github.com/tharlesmoreto/shoot/releases/latest)
+O Shoot funciona em segundo plano na bandeja do Windows. A interface está disponível em português do Brasil, inglês e espanhol.
 
 ## English
 
-**Shoot** is a screenshot app for Windows. With the shortcut enabled in settings, press **Print Screen** to select an area. You can also click the system tray icon.
+**Shoot** brings screenshot capture, annotation, and sharing into one workflow. Use it to build tutorials, illustrate support requests, or keep a visual reference visible while you work.
 
-- Annotate with a pencil, highlighter, shapes, arrows, and text. Use the eraser, **Ctrl+Z** to undo, and **Ctrl+Y** to redo.
-- Copy with **Ctrl+C**, save as PNG or JPEG with **Ctrl+S**, or pin the screenshot above other windows with **Ctrl+F**.
-- Drag a pinned image to move it, scroll to zoom, and double-click to unpin it.
+- **Capture what you need.** Select an adjustable region or capture the entire screen. The selection displays the image dimensions in pixels.
+- **Highlight the details.** Use the pencil, highlighter, lines, arrows, shapes, and editable text to explain what’s on screen. Adjust color, thickness, and opacity where supported.
+- **Cover information or revise annotations.** Use a filled rectangle to cover information, erase marks with the eraser, or undo and redo your edits.
+- **Put the image to work.** Copy it to the clipboard, save it as PNG or JPEG, or pin it above other windows. Move, resize, or dismiss a pinned image as needed.
 
-Download **Shoot-Setup.exe**, run it, and choose your language and installation folder. Windows may ask for administrator permission. [Download the installer](https://github.com/tharlesmoreto/shoot/releases/latest)
+Shoot runs in the Windows system tray. Its interface is available in Brazilian Portuguese, English, and Spanish.
 
 ## Español
 
-**Shoot** es una aplicación de captura de pantalla para Windows. Con el atajo habilitado en la configuración, pulsa **Impr Pant** para seleccionar un área. También puedes hacer clic en el icono de la bandeja del sistema.
+**Shoot** reúne la captura, la edición y el uso compartido de imágenes de pantalla. Sirve para crear tutoriales, ilustrar solicitudes de soporte o mantener una referencia visual a mano mientras trabajas.
 
-- Anota con lápiz, resaltador, formas, flechas y texto. Usa el borrador, **Ctrl+Z** para deshacer y **Ctrl+Y** para rehacer.
-- Copia con **Ctrl+C**, guarda en PNG o JPEG con **Ctrl+S** o fija la captura sobre otras ventanas con **Ctrl+F**.
-- Arrastra una imagen fijada para moverla, usa la rueda del ratón para ajustar el zoom y haz doble clic para desfijarla.
+- **Captura lo que necesitas.** Selecciona un área ajustable o captura toda la pantalla. La selección muestra las dimensiones de la imagen en píxeles.
+- **Resalta los detalles.** Usa el lápiz, el resaltador, las líneas, las flechas, las formas y el texto editable para explicar lo que aparece en pantalla. Ajusta el color, el grosor y la opacidad en las herramientas compatibles.
+- **Cubre información o corrige las anotaciones.** Usa un rectángulo relleno para cubrir información, borra las marcas con el borrador o deshaz y rehace tus cambios.
+- **Usa la imagen donde la necesites.** Cópiala al portapapeles, guárdala en PNG o JPEG o fíjala sobre otras ventanas. Puedes mover, redimensionar y quitar una captura fijada.
 
-Descarga **Shoot-Setup.exe**, ejecútalo y elige el idioma y la carpeta de instalación. Windows puede solicitar permisos de administrador. [Descargar el instalador](https://github.com/tharlesmoreto/shoot/releases/latest)
+Shoot funciona en segundo plano desde la bandeja del sistema de Windows. La interfaz está disponible en portugués de Brasil, inglés y español.
