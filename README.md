@@ -1,8 +1,8 @@
 # Shoot
 
 **Captura de imagens de tela para Windows**  
-**Screenshot capture and annotation for Windows**  
-**Captura y edición de imágenes de pantalla para Windows**
+**Screenshot capture for Windows**  
+**Captura de imágenes de pantalla para Windows**
 
 [Baixar para Windows / Download for Windows / Descargar para Windows](https://github.com/tharlesmoreto/shoot/releases/download/v1.0/Shoot-Setup.exe)
 
