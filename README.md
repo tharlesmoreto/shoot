@@ -19,6 +19,12 @@ O **Shoot** reúne captura, edição e compartilhamento de imagens em um único 
 
 A interface está disponível em português do Brasil, inglês e espanhol.
 
+### Aviso do Windows na instalação
+
+O instalador do Shoot ainda não tem assinatura digital. Ao abri-lo, o Microsoft Defender SmartScreen pode exibir **“O Windows protegeu o computador”** por não reconhecer o aplicativo. Esse aviso, por si só, não significa que o Windows detectou um vírus.
+
+Se você baixou o **Shoot-Setup.exe** pelo link oficial acima e reconhece o arquivo, clique em **Mais informações** e depois em **Executar assim mesmo** para iniciar a instalação. Se o arquivo veio de outra fonte ou se o Windows indicar uma ameaça específica, cancele a instalação.
+
 ## English
 
 **Shoot** brings screenshot capture, annotation, and sharing into one workflow. Use it to build tutorials, illustrate support requests, or keep a visual reference visible while you work.
@@ -30,6 +36,12 @@ A interface está disponível em português do Brasil, inglês e espanhol.
 
 Its interface is available in Brazilian Portuguese, English, and Spanish.
 
+### Windows warning during installation
+
+The Shoot installer is not digitally signed yet. Microsoft Defender SmartScreen may display **“Windows protected your PC”** when it does not recognize the app. This warning alone does not mean Windows detected a virus.
+
+If you downloaded **Shoot-Setup.exe** from the official link above and recognize the file, click **More info** and then **Run anyway** to start installation. If the file came from another source or Windows reports a specific threat, cancel the installation.
+
 ## Español
 
 **Shoot** reúne la captura, la edición y el uso compartido de imágenes de pantalla. Sirve para crear tutoriales, ilustrar solicitudes de soporte o mantener una referencia visual a mano mientras trabajas.
@@ -40,3 +52,9 @@ Its interface is available in Brazilian Portuguese, English, and Spanish.
 - **Usa la imagen donde la necesites.** Cópiala al portapapeles, guárdala en PNG o JPEG o fíjala sobre otras ventanas. Puedes mover, redimensionar y quitar una captura fijada.
 
 La interfaz está disponible en portugués de Brasil, inglés y español.
+
+### Aviso de Windows durante la instalación
+
+El instalador de Shoot aún no tiene firma digital. Microsoft Defender SmartScreen puede mostrar **«Windows protegió su PC»** si no reconoce la aplicación. Este aviso, por sí solo, no significa que Windows haya detectado un virus.
+
+Si descargaste **Shoot-Setup.exe** desde el enlace oficial de arriba y reconoces el archivo, haz clic en **Más información** y luego en **Ejecutar de todas formas** para iniciar la instalación. Si el archivo procede de otra fuente o Windows indica una amenaza específica, cancela la instalación.
