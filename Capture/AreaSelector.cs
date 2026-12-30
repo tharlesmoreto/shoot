@@ -217,6 +217,8 @@ internal sealed partial class AreaSelector : Form
     {
         base.OnShown(e);
         if (!selecting) ShowToolbar();
+        Activate();
+        Focus();
     }
 
     protected override void Dispose(bool disposing)
@@ -559,8 +561,14 @@ internal sealed partial class AreaSelector : Form
             ApplyAnnotationHistory(keyData == (Keys.Control | Keys.Y));
             return true;
         }
-        if (keyData != Keys.Escape) return base.ProcessCmdKey(ref msg, keyData);
-        DialogResult = DialogResult.Cancel;
+        return base.ProcessCmdKey(ref msg, keyData);
+    }
+
+    protected override bool ProcessDialogKey(Keys keyData)
+    {
+        if (keyData != Keys.Escape) return base.ProcessDialogKey(keyData);
+        if (textEditor != null) FinishTextEditor(false);
+        else DialogResult = DialogResult.Cancel;
         return true;
     }
 
