@@ -20,8 +20,7 @@ O **Shoot** ajuda você a registrar uma parte da tela ou a tela inteira para tut
 
 O botão acima baixa o instalador da **prévia de gravação** para Windows. [Instalador da versão estável](https://github.com/tharlesmoreto/shoot/releases/download/v1.0-rev2/Shoot-Setup.exe) · [Código-fonte da prévia](https://github.com/tharlesmoreto/shoot/releases/download/recording-preview/Shoot-codigo-fonte.zip)
 
-> [!WARNING]
-> **Aviso do Windows**
+> ⚠️ **Aviso do Windows**
 >
 > O instalador ainda não tem assinatura digital. Se o Microsoft Defender SmartScreen mostrar **O Windows protegeu o computador**, confirme que baixou o arquivo de uma destas releases oficiais. Caso decida continuar, clique em **Mais informações** e depois em **Executar assim mesmo**, se a opção aparecer.
 
@@ -37,8 +36,7 @@ O botão acima baixa o instalador da **prévia de gravação** para Windows. [In
 
 The button above downloads the Windows installer for the **screen recording preview**. [Stable installer](https://github.com/tharlesmoreto/shoot/releases/download/v1.0-rev2/Shoot-Setup.exe) · [Preview source code](https://github.com/tharlesmoreto/shoot/releases/download/recording-preview/Shoot-codigo-fonte.zip)
 
-> [!WARNING]
-> **Windows warning**
+> ⚠️ **Windows warning**
 >
 > The installer is currently unsigned. If Microsoft Defender SmartScreen displays **Windows protected your PC**, confirm you downloaded the file from one of these official releases. If you decide to proceed, click **More info**, then **Run anyway** if available.
 
@@ -54,8 +52,7 @@ The button above downloads the Windows installer for the **screen recording prev
 
 El botón de arriba descarga el instalador para Windows de la **versión preliminar de grabación**. [Instalador de la versión estable](https://github.com/tharlesmoreto/shoot/releases/download/v1.0-rev2/Shoot-Setup.exe) · [Código fuente de la versión preliminar](https://github.com/tharlesmoreto/shoot/releases/download/recording-preview/Shoot-codigo-fonte.zip)
 
-> [!WARNING]
-> **Aviso de Windows**
+> ⚠️ **Aviso de Windows**
 >
 > El instalador aún no tiene firma digital. Si Microsoft Defender SmartScreen muestra **Windows protegió su PC**, comprueba que descargaste el archivo de una de estas versiones oficiales. Si decides continuar, haz clic en **Más información** y luego en **Ejecutar de todas formas**, si aparece la opción.
 
