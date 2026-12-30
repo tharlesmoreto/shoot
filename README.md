@@ -17,7 +17,7 @@ O **Shoot** reúne captura, edição e compartilhamento de imagens em um único 
 - **Oculte dados ou corrija marcações.** Cubra informações com um retângulo preenchido. Apague marcas com a borracha ou use o histórico para desfazer e refazer.
 - **Use a imagem onde quiser.** Copie para a área de transferência, salve em PNG ou JPEG ou fixe a imagem sobre outras janelas. A captura fixada pode ser movida, redimensionada e removida.
 
-O Shoot funciona em segundo plano na bandeja do Windows. A interface está disponível em português do Brasil, inglês e espanhol.
+A interface está disponível em português do Brasil, inglês e espanhol.
 
 ## English
 
@@ -28,7 +28,7 @@ O Shoot funciona em segundo plano na bandeja do Windows. A interface está dispo
 - **Cover information or revise annotations.** Use a filled rectangle to cover information, erase marks with the eraser, or undo and redo your edits.
 - **Put the image to work.** Copy it to the clipboard, save it as PNG or JPEG, or pin it above other windows. Move, resize, or dismiss a pinned image as needed.
 
-Shoot runs in the Windows system tray. Its interface is available in Brazilian Portuguese, English, and Spanish.
+Its interface is available in Brazilian Portuguese, English, and Spanish.
 
 ## Español
 
@@ -39,4 +39,4 @@ Shoot runs in the Windows system tray. Its interface is available in Brazilian P
 - **Cubre información o corrige las anotaciones.** Usa un rectángulo relleno para cubrir información, borra las marcas con el borrador o deshaz y rehace tus cambios.
 - **Usa la imagen donde la necesites.** Cópiala al portapapeles, guárdala en PNG o JPEG o fíjala sobre otras ventanas. Puedes mover, redimensionar y quitar una captura fijada.
 
-Shoot funciona en segundo plano desde la bandeja del sistema de Windows. La interfaz está disponible en portugués de Brasil, inglés y español.
+La interfaz está disponible en portugués de Brasil, inglés y español.
