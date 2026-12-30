@@ -1,0 +1,89 @@
+CONTRATO DE LICENCIA DE USO DE SOFTWARE Y TÉRMINOS DE UTILIZACIÓN
+
+Shoot – Aplicación de captura de pantalla
+
+Última actualización: diciembre de 2026
+
+Al instalar o utilizar Shoot, el usuario declara que ha leído, comprendido y aceptado las condiciones de este contrato, que establece las reglas de utilización del software desarrollado y puesto a disposición por la empresa Shoot.
+
+1. Finalidad y licencia de uso
+
+Shoot es una aplicación para Windows destinada a capturar imágenes de la pantalla del ordenador. Permite registrar contenidos para fines personales o profesionales, como documentación, soporte técnico, demostraciones, tutoriales y registros de actividades.
+
+La empresa Shoot concede al usuario una licencia de uso personal o profesional, no exclusiva e intransferible, limitada a las condiciones establecidas en este contrato. Esta licencia no supone la transferencia de la propiedad ni la cesión de derechos sobre el software.
+
+2. Privacidad y uso permitido
+
+La aplicación debe utilizarse de manera ética, responsable y conforme a la legislación vigente.
+
+El usuario es responsable de las imágenes capturadas, almacenadas y compartidas, y debe respetar la privacidad, los datos personales, la información confidencial y los derechos de terceros.
+
+Shoot no deberá realizar capturas ocultas ni capturas sin una acción autorizada por el usuario.
+
+Queda expresamente prohibido utilizar el software para:
+
+- Vigilar clandestinamente a personas o vulnerar su privacidad.
+- Capturar o divulgar información privada de terceros de manera ilícita.
+- Cometer fraudes, extorsiones, amenazas, acoso u otras actividades ilegales.
+- Infringir derechos de autor, vulnerar secretos comerciales o incumplir obligaciones de confidencialidad.
+- Comprometer la seguridad o la integridad de los sistemas y de la información de terceros.
+
+Todo tratamiento de datos personales por parte de la empresa Shoot deberá ajustarse a la legislación aplicable, especialmente a la Ley General de Protección de Datos Personales de Brasil (LGPD – Ley n.º 13.709/2018).
+
+3. Responsabilidades y limitaciones
+
+El usuario es responsable del uso de la aplicación y de las consecuencias de sus acciones, incluido el intercambio y la divulgación de las imágenes capturadas.
+
+La empresa Shoot procura mantener el software funcional y fiable, pero no garantiza su disponibilidad ininterrumpida, la ausencia absoluta de fallos ni la compatibilidad permanente con todas las configuraciones de hardware y software.
+
+Dentro de los límites establecidos por la legislación aplicable, la empresa Shoot no se hace responsable de la pérdida de archivos causada por fallos del dispositivo o del sistema operativo o por acciones del propio usuario, ni del uso indebido de las imágenes capturadas o compartidas.
+
+Se recomienda al usuario mantener copias de seguridad de sus archivos importantes.
+
+4. Propiedad intelectual y derechos de autor
+
+Shoot, incluido su código fuente, estructura, interfaz, identidad visual, elementos gráficos, funcionalidades y documentación, está protegido por las leyes de derechos de autor y propiedad intelectual.
+
+© 2026 Shoot. Todos los derechos reservados.
+
+Salvo en los supuestos permitidos por la ley, se prohíbe lo siguiente sin autorización expresa de los respectivos titulares:
+
+- La reproducción, distribución o comercialización no autorizada del software.
+- La modificación, adaptación o creación de versiones derivadas.
+- La eliminación o alteración de avisos de derechos de autor y de identificaciones de titularidad.
+- La ingeniería inversa, descompilación o desensamblaje, salvo en las situaciones permitidas por la legislación aplicable.
+
+El uso de Shoot no otorga al usuario ningún derecho de propiedad sobre el software ni sobre sus componentes.
+
+5. Suspensión y terminación de la licencia
+
+El incumplimiento de las condiciones de este contrato podrá dar lugar a la suspensión o terminación de la licencia de uso, respetando los derechos y las garantías previstos en la legislación vigente.
+
+El usuario podrá dejar de utilizar la aplicación en cualquier momento mediante su desinstalación.
+
+6. Actualización de los términos
+
+La empresa Shoot podrá actualizar este contrato debido a cambios en el software, los requisitos técnicos o la legislación aplicable.
+
+Los cambios relevantes se comunicarán por medios adecuados y, cuando sea necesario, se podrá solicitar una nueva aceptación.
+
+7. Legislación aplicable
+
+Este contrato se regirá por las leyes de la República Federativa de Brasil, especialmente por las disposiciones relativas a los derechos de autor, la propiedad intelectual, la protección de datos personales y la protección de los consumidores, cuando sean aplicables.
+
+8. Aceptación del contrato
+
+Al marcar la casilla de conformidad durante la instalación, el usuario declara que:
+
+- Ha leído y comprendido todas las condiciones de este contrato.
+- Conoce los permisos, las restricciones y las responsabilidades relacionados con el uso de Shoot.
+- Acepta los términos establecidos y autoriza que se registre su aceptación de esta edición como prueba.
+
+La aceptación expresa de este contrato es obligatoria para continuar con la instalación de la aplicación.
+
+Si el usuario no acepta las condiciones presentadas, deberá cancelar la instalación.
+
+
+Empresa Shoot
+
+© 2026 Shoot. Todos los derechos reservados.

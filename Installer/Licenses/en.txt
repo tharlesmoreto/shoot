@@ -1,0 +1,89 @@
+SOFTWARE LICENSE AGREEMENT AND TERMS OF USE
+
+Shoot – Screen Capture Application
+
+Last updated: December 2026
+
+By installing or using Shoot, the user declares that they have read, understood, and agreed to the conditions of this agreement, which sets out the rules for using the software developed and made available by Shoot.
+
+1. Purpose and license to use
+
+Shoot is a Windows application for capturing images of the computer screen. It lets users record content for personal or professional purposes such as documentation, technical support, demonstrations, tutorials, and activity records.
+
+Shoot grants the user a non-exclusive, non-transferable license for personal or professional use, subject to the conditions established in this agreement. This license does not transfer ownership or assign any rights in the software.
+
+2. Privacy and permitted use
+
+The application must be used ethically, responsibly, and in compliance with applicable law.
+
+The user is responsible for the images they capture, store, and share, and must respect privacy, personal data, confidential information, and the rights of third parties.
+
+Shoot must not capture images covertly or without an action authorized by the user.
+
+It is expressly prohibited to use the software to:
+
+- Covertly monitor people or violate their privacy.
+- Unlawfully capture or disclose private information belonging to third parties.
+- Engage in fraud, extortion, threats, harassment, or other illegal activities.
+- Infringe copyright, misappropriate trade secrets, or breach confidentiality obligations.
+- Compromise the security or integrity of third-party systems and information.
+
+Any processing of personal data by Shoot must comply with applicable law, particularly Brazil’s General Personal Data Protection Law (LGPD – Law No. 13,709/2018).
+
+3. Responsibilities and limitations
+
+The user is responsible for their use of the application and the consequences of their actions, including sharing and disclosing captured images.
+
+Shoot makes efforts to keep the software functional and reliable but does not guarantee uninterrupted availability, the complete absence of errors, or ongoing compatibility with all hardware and software configurations.
+
+Subject to the limits established by applicable law, Shoot is not liable for file losses resulting from device or operating system failures or from the user’s own actions, or for misuse of captured or shared images.
+
+The user is advised to keep backup copies of important files.
+
+4. Intellectual property and copyright
+
+Shoot, including its source code, structure, interface, visual identity, graphic elements, features, and documentation, is protected by copyright and intellectual property laws.
+
+© 2026 Shoot. All rights reserved.
+
+The following are prohibited without the express authorization of the respective rights holders, except as permitted by law:
+
+- Unauthorized reproduction, distribution, or commercialization of the software.
+- Modification, adaptation, or creation of derivative versions.
+- Removal or alteration of copyright notices and ownership identifiers.
+- Reverse engineering, decompilation, or disassembly, except where permitted by applicable law.
+
+Using Shoot grants the user no ownership rights in the software or its components.
+
+5. Suspension and termination of the license
+
+Failure to comply with this agreement may result in suspension or termination of the license, subject to the rights and guarantees provided by applicable law.
+
+The user may stop using the application at any time by uninstalling it.
+
+6. Updates to the terms
+
+Shoot may update this agreement in response to changes in the software, technical requirements, or applicable law.
+
+Material changes will be communicated through appropriate means and, where necessary, acceptance may be requested again.
+
+7. Applicable law
+
+This agreement is governed by the laws of the Federative Republic of Brazil, particularly its provisions on copyright, intellectual property, personal data protection, and consumer protection, where applicable.
+
+8. Acceptance of the agreement
+
+By selecting the agreement checkbox during installation, the user declares that they:
+
+- Have read and understood all the conditions of this agreement.
+- Are aware of the permissions, restrictions, and responsibilities associated with using Shoot.
+- Agree to the terms and authorize the recording of their acceptance of this edition as evidence.
+
+Express acceptance of this agreement is required to proceed with application installation.
+
+If the user does not agree to these conditions, they must cancel installation.
+
+
+Shoot
+
+© 2026 Shoot. All rights reserved.
