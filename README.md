@@ -3,7 +3,7 @@
   <h1>Shoot</h1>
   <p><strong>Capturas e gravações de tela para Windows<br>Screen captures and recordings for Windows<br>Capturas y grabaciones de pantalla para Windows</strong></p>
   <p>
-    <a href="https://github.com/tharlesmoreto/shoot/releases/download/recording-preview/Shoot-Setup.exe"><img src="https://img.shields.io/badge/Windows-Baixar%20instalador%20%2F%20Download%20installer%20%2F%20Descargar%20instalador-68E5C3?style=for-the-badge" alt="Baixar instalador / Download installer / Descargar instalador"></a>
+    <a href="https://github.com/tharlesmoreto/shoot/releases/latest/download/Shoot-Setup.exe"><img src="https://img.shields.io/badge/Windows-Baixar%20instalador%20%2F%20Download%20installer%20%2F%20Descargar%20instalador-68E5C3?style=for-the-badge" alt="Baixar instalador / Download installer / Descargar instalador"></a>
   </p>
   <p><a href="#português">Português</a> · <a href="#english">English</a> · <a href="#español">Español</a></p>
 </div>
