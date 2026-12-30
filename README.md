@@ -4,7 +4,7 @@
 **Screenshot capture for Windows**  
 **Captura de imágenes de pantalla para Windows**
 
-[![Baixar para Windows / Download for Windows / Descargar para Windows](https://img.shields.io/badge/Windows-Baixar%20%2F%20Download%20%2F%20Descargar-68E5C3?style=for-the-badge)](https://github.com/tharlesmoreto/shoot/releases/download/v1.0/Shoot-Setup.exe)
+[![Baixar para Windows / Download for Windows / Descargar para Windows](https://img.shields.io/badge/Windows-Baixar%20%2F%20Download%20%2F%20Descargar-68E5C3?style=for-the-badge)](https://github.com/tharlesmoreto/shoot/releases/download/v1.0-rev2/Shoot-Setup.exe)
 
 [Português](#português) · [English](#english) · [Español](#español)
 
